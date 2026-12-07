@@ -5,10 +5,3 @@ Currently building a production-inspired centralized exchange
 and contributing to open source.
 
 [Portfolio](https://parthkadam.tech) · [LinkedIn](https://www.linkedin.com/in/parthganpatkadam/) · [X](https://x.com/parthdot404) 
-
-## Writing
-
-Backend engineering, production incidents, architecture,
-and lessons from building software.
-
-[Read my writing →](https://www.parthkadam.tech/blog)
