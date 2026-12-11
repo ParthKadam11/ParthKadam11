@@ -1,11 +1,19 @@
-# Parth Kadam
+<p align="center">
+  <img src="./banner.webp" width="100%" alt="Wide banner: green grass strands swaying in the wind in a seamless loop">
+</p>
 
-i build things end-to-end in full stack + applied ai 
+<p align="right">
+  <sub><a href="./banner.mp4">Banner video (MP4)</a></sub>
+</p>
 
-[Portfolio](https://parthkadam.tech) · [LinkedIn](https://www.linkedin.com/in/parthganpatkadam/) · [X](https://x.com/parthdot404) 
+<h1 align="center">Parth Kadam</h1>
 
 <p align="center">
-  <a href="https://github.com/ParthKadam11/ParthKadam11/blob/main/grass-hero-flow.mp4">
-    <img src="https://raw.githubusercontent.com/ParthKadam11/ParthKadam11/main/grass-hero-flow.gif" alt="Looping video preview" width="100%">
-  </a>
+  I build things end-to-end — full-stack development &amp; applied AI.
+</p>
+
+<p align="center">
+  <a href="https://parthkadam.tech">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/parthganpatkadam/">LinkedIn</a> ·
+  <a href="https://x.com/parthdot404">X</a>
 </p>
