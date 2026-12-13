@@ -2,6 +2,6 @@
 
 i build things end-to-end in full stack + applied ai · [my little corner of internet](https://parthkadam.tech) · [medium](https://medium.com/@parthdot404) · [linkedin](https://www.linkedin.com/in/parthganpatkadam/) · [x](https://x.com/parthdot404)
 
-<p align="center">
+<p align="center" onclick="none">
   <img src="./banner.webp" width="100%" alt="Green grass strands swaying in the wind in a seamless loop">
 </p>
